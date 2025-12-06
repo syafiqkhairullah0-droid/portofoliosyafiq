@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portofolio</title>
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <a>Syafiq Portofolio</a>
+      </div>
+
+      
+
+      <div class="nav-item">
+        <a href="home">Home</a>
+        <a href="about">About</a>
+        <a href="skills">Skills</a>
+        <a href="project">Project</a>
+        <span class="divider">|</span>
+        <a href="https://github.com/syafiqkhairulllah-dotcom"
+          ><i data-feather="github"></i
+        ></a>
+        <a href="https://www.instagram.com/portofoliosyfiq/?__pwa=1#"
+          ><i data-feather="instagram"></i
+        ></a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Hello I`am <span>Syafiq</span></h1>
+        <p>This Is My Portofolio</p>
+        <a href="#" target="_blank">
+          <button class="btn">Get Started</button>
+        </a>
+      </div>
+    </section>
+
+    <div class="about-section">
+      <h1 class="about-title">About Me</h1>
+      <div class="about-box">
+        <div class="about-text">
+          <p>
+            Saya adalah seorang pelajar di SMK Taruna Bhakti, saya memilih jurusan RPL
+            dan saya adalah murid dari kelas X, tepatnya di kelas X RPL 5. Saya memiliki
+            hobi yang sangat saya sukai yaitu coding dan game. Dengan ketertarikan dan
+            semangat yang saya miliki dalam dunia teknologi dan pemrograman, saya
+            berharap suatu hari nanti saya bisa menjadi programmer yang profesional.
+          </p>
+          <a href="/asset/foto.pdf" download>Download CV</a>
+        </div>
+        <div class="about-photo">
+          <img src="/asset/img.jpg" alt="foto saya">
+        </div>
+      </div>
+    </div>
+    
+    
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
+
+
+<div class="hero-skills">
+  <h1>My Skills</h1>
+</div>
+
+  <div class="skills-container">
+    
+    <div class="skills-box html5">
+      <i class="devicon-html5-plain colored"></i>
+      <span>HTML</span>
+    </div>
+    
+    <div class="skills-box python">
+      <i class="devicon-python-plain colored"></i>
+      <span>PYTHON</span>
+    </div>
+
+    <div class="skills-box css3">
+      <i class="devicon-css3-plain colored"></i>
+      <span>CSS</span>
+    </div>
+    
+    <div class="skills-box javascript">
+      <i class="devicon-javascript-plain colored"></i>
+      <span>JAVA SCRIPT</span>
+    </div>
+    
+    <div class="skills-box illustrator">
+      <i class="devicon-illustrator-plain colored"></i>
+      <span>ADOBE ILLUSTRATOR</span>
+    </div>
+  </div>
+</div>
+
+<div class="project">
+  <h1 class="project-title">Project</h1>
+
+  <div class="project-container">
+    <div class="project-card">
+      <img src="/asset/rs6.jpg" alt="Project 1" />
+      <h2>Project 1</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit necodio, praesent libero</p>
+      <button class="btn-view">lihat gambar</button>
+    </div>
+
+    <div class="project-card active">
+      <img src="/asset/paggani.jpg" alt="Project 2" />
+      <h2>Project 2</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit necodio, praesent libero</p>
+      <button class="btn-view">lihat gambar</button>
+    </div>
+
+    <div class="project-card">
+      <img src="/asset/m4.jpg" alt="Project 3" />
+      <h2>Project 3</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit necodio, praesent libero</p>
+      <button class="btn-view">lihat gambar</button>
+    </div>
+  </div>
+</div>
+
+<div class="contact-container">
+        <div class="Contact-box">
+          <h1>Contact Me</h1>
+          <form  action="https://formspree.io/f/xldzkaqo" method="POST">
+            <input type="text" name="Nama" class="input-contact" placeholder="Your Name..." required>
+            <input type="email" name="Email" class="input-contact" placeholder="Your Email..." required>
+            <textarea name="Pesan" placeholder="write you message..." class="input-contact" required></textarea>
+            
+            <input type="hidden" name="_format" value="plain">
+            
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+  <div class="footer-top"></div>
+
+  <h2 class="footer-title">Let`s Contact To My Social Media</h2>
+
+  <div class="footer-icons">
+    <a href="https://github.com/syafiqkhairulllah-dotcom"><i data-feather="github"></i></a>
+    <a href="https://www.instagram.com/portofoliosyfiq/?__pwa=1#"><i data-feather="instagram"></i></a>
+  </div>
+
+  <p class="footer-copy">@2025 Achmad Syafiq Khairullah</p>
+</footer>
+
+
+<script>
+      feather.replace();
+    </script>
+  </body>
+</html>
